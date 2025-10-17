@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\willy\\source\\repos\\reportes de ventas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8617E6B1-C354-4427-AD89-72715EED7E68}|reportes de ventas\\reportes de ventas.csproj|C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8617E6B1-C354-4427-AD89-72715EED7E68}|reportes de ventas\\reportes de ventas.csproj|solutionrelative:reportes de ventas\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8617E6B1-C354-4427-AD89-72715EED7E68}|reportes de ventas\\reportes de ventas.csproj|C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8617E6B1-C354-4427-AD89-72715EED7E68}|reportes de ventas\\reportes de ventas.csproj|solutionrelative:reportes de ventas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8617E6B1-C354-4427-AD89-72715EED7E68}|reportes de ventas\\reportes de ventas.csproj|c:\\users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8617E6B1-C354-4427-AD89-72715EED7E68}|reportes de ventas\\reportes de ventas.csproj|solutionrelative:reportes de ventas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8617E6B1-C354-4427-AD89-72715EED7E68}|reportes de ventas\\reportes de ventas.csproj|C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{8617E6B1-C354-4427-AD89-72715EED7E68}|reportes de ventas\\reportes de ventas.csproj|solutionrelative:reportes de ventas\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 18,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\Form1.cs",
+              "RelativeDocumentMoniker": "reportes de ventas\\Form1.cs",
+              "ToolTip": "C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "reportes de ventas\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T04:01:41.243Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "reportes de ventas\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\Form1.Designer.cs",
+              "RelativeToolTip": "reportes de ventas\\Form1.Designer.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAkwBoBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T04:45:19.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\Form1.resx",
+              "RelativeDocumentMoniker": "reportes de ventas\\Form1.resx",
+              "ToolTip": "C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\Form1.resx",
+              "RelativeToolTip": "reportes de ventas\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-14T04:46:27.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\Form1.cs",
+              "RelativeDocumentMoniker": "reportes de ventas\\Form1.cs",
+              "ToolTip": "C:\\Users\\willy\\source\\repos\\reportes de ventas\\reportes de ventas\\Form1.cs",
+              "RelativeToolTip": "reportes de ventas\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T04:13:10.691Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 18,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

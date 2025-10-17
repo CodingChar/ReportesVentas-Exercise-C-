@@ -1,0 +1,11 @@
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\bin\Debug\reportes de ventas.exe.config
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\bin\Debug\reportes de ventas.exe
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\bin\Debug\reportes de ventas.pdb
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\obj\Debug\reportes de ventas.csproj.AssemblyReference.cache
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\obj\Debug\reportes_de_ventas.Form1.resources
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\obj\Debug\reportes_de_ventas.Properties.Resources.resources
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\obj\Debug\reportes de ventas.csproj.GenerateResource.cache
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\obj\Debug\reportes de ventas.csproj.CoreCompileInputs.cache
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\obj\Debug\reportes de ventas.exe
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\obj\Debug\reportes de ventas.pdb
+C:\Users\willy\source\repos\reportes de ventas\reportes de ventas\obj\Debug\reportes de ventas.exe.config
